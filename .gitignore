@@ -95,3 +95,8 @@ output/
 CLAUDE.md
 .env
 /graphify-out/
+
+# Generated copies of the PLUTO and PDF apps (tools/vendor_apps.py). They hold
+# file types that are ignored elsewhere in this repository.
+!/homer_pluto/uipy/ui_*.py
+!/homer_pdf/redcap/example/events.csv

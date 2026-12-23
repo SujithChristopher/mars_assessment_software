@@ -11,6 +11,18 @@ This repository contains two separate applications for the MARS (Motor Assessmen
 
 Both applications communicate with the MARS embedded device using the JEDI serial communication protocol.
 
+### Unified HOMER App
+
+`homer_app.py` runs MARS, PLUTO and the PDF manager in one PySide6 window.
+
+- `homer/shell.py` - window, sidebar, switching between tools
+- `homer/patient.py` - the shared patient bar
+- `homer/tools.py`, `homer/pluto_window.py` - adapters around each app's own main window
+- `homer_pluto/`, `homer_pdf/` - **generated, do not edit**. Change the original repository and rerun `tools/vendor_apps.py`. PLUTO has its own `qtjedi`, so its imports are prefixed with the package name.
+- `tests/test_homer_app.py` - runs against simulated robots (`tests/fake_robots.py`)
+
+Only one robot may be connected at a time; leaving a tool disconnects its robot after asking.
+
 ## Development Setup
 
 ### Python Application Dependencies

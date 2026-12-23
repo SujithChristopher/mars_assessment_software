@@ -1,13 +1,18 @@
 [project]
 name = "mars-assessment-software"
 version = "0.1.0"
-description = "Add your description here"
+description = "MARS assessment software and the unified HOMER app"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "boto3>=1.43.27",
+    "numpy>=2.4.3",
+    "pandas>=3.0.1",
     "pyinstaller>=6.19.0",
+    "pypdf>=6.6.0,<7",
+    "pyqtgraph>=0.14.0",
     "pyserial>=3.5",
     "pyside6>=6.10.2",
     "python-dotenv>=1.2.2",
+    "reportlab>=4.2.0",
 ]
